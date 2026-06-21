@@ -2,62 +2,189 @@
 <html>
 
 <head>
-    <title>Basic Calculator</title>
-    <link rel="stylesheet" type="text/css" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT industry</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <div class="container">
-        <h1>Basic Calculator</h1>
+    <nav>
+        <div class="logo">Sushil</div>
 
-        <button onclick="calculate('add')">Addition</button>
-        <button onclick="calculate('sub')">Subtraction</button>
-        <button onclick="calculate('mul')">Multiplication</button>
-        <button onclick="calculate('div')">Division</button>
-        <button onclick="calculate('mod')">Modulus</button>
-        <button onclick="calculate('exp')">Exponent</button>
+        <ul>
+            <a href="#home">Home</a>
+            <a href="#about">About Us</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </ul>
+
+        <button>Try Now</button>
+    </nav>
+
+    <!-- Home Section -->
+    <div id="home">
+
+        <div class="left-div">
+            <h1>
+                Hi, I'm <span>sushil sutar</span>
+            </h1>
+
+            <h2>Student</h2>
+
+            <p>
+                A passionate student with a keen interest in web development and technology.
+                I enjoy learning new skills, creating websites using HTML and CSS, and
+                continuously improving my knowledge. My goal is to become a skilled web
+                developer and build modern, user friendly websites.
+            </p>
+
+            <div class="social-icons">
+
+                <a>
+                    <img src="https://cdn-icons-png.flaticon.com/128/2111/2111432.png" alt="github">
+                </a>
+
+                <a>
+                    <img src="https://cdn-icons-png.flaticon.com/128/1384/1384014.png" alt="linkedin">
+                </a>
+
+                <a href="https://www.instagram.com/sushil_sutar/">
+                    <img src="https://cdn-icons-png.flaticon.com/128/1384/1384031.png" alt="instagram">
+                </a>
+
+            </div>
+
+            <button>Contact Me</button>
+
+        </div>
+
+        <div class="sushil-img">
+            <h1></h1>
+        </div>
+
+        <div class="right-div">
+            <a href="">
+                <div class="circle-border">
+                    <img src="https://cdn-icons-png.flaticon.com/512/847/847969.png">
+                </div>
+            </a>
+        </div>
+
     </div>
 
-    <script>
+    <!-- ABOUT US -->
+    <section id="about">
 
-        const calculate = (operation) => {
+        <div class="left">
+            <div class="circle-border">
+                <img src="https://cdn-icons-png.flaticon.com/512/847/847969.png">
+            </div>
+        </div>
 
-            let num1 = Number(prompt("Enter first number:"));
-            let num2 = Number(prompt("Enter second number:"));
+        <div class="right">
 
-            let result;
+            <h1>About <span>Me</span></h1>
 
-            if (operation === "add") {
-                result = num1 + num2;
-            }
-            else if (operation === "sub") {
-                result = num1 - num2;
-            }
-            else if (operation === "mul") {
-                result = num1 * num2;
-            }
-            else if (operation === "div") {
-                result = num2 !== 0
-                    ? num1 / num2
-                    : "Cannot divide by 0";
-            }
-            else if (operation === "mod") {
-                result = num1 % num2;
-            }
-            else if (operation === "exp") {
-                result = num1 ** num2;
-            }
+            <p>
+                Hello! My name is Sushil, and I am studying at Government Polytechnic
+                Ambad. I have a strong interest in programming and web development.
+                Currently, I am learning HTML, CSS, and JavaScript to improve my web
+                development skills and create modern, user-friendly websites.
+            </p>
 
-            alert("Result: " + result);
+            <p>
+                My goal is to become a Software Engineer and build innovative software
+                solutions. Apart from coding, I enjoy gaming and exploring new technologies,
+                which helps me stay creative and continuously learn new things.
+            </p>
 
-            console.log("Number 1:", num1);
-            console.log("Number 2:", num2);
-            console.log("Operation:", operation);
-            console.log("Result:", result);
-        };
+            <button class="read-btn">Read More</button>
 
-    </script>
+        </div>
+
+    </section>
+
+    <!-- Services -->
+    <section id="services">
+
+        <h1 class="services-heading">Services</h1>
+
+        <div class="services-container">
+
+            <div class="service1">
+                <img src="https://cdn-icons-png.flaticon.com/128/1336/1336494.png" alt="Web">
+
+                <h1>Web Development</h1>
+
+                <p>
+                    Create responsive and dynamic websites using modern technologies and
+                    best practices.
+                </p>
+            </div>
+
+            <div class="service3">
+                <img src="https://cdn-icons-png.flaticon.com/128/8448/8448908.png" alt="apps">
+
+                <h1>UI/UX Design</h1>
+
+                <p>
+                    Design beautiful and intuitive user interfaces that delight your users.
+                </p>
+            </div>
+
+            <div class="service4">
+                <img src="https://cdn-icons-png.flaticon.com/128/16318/16318927.png" alt="apps">
+
+                <h1>Backend Development</h1>
+
+                <p>
+                    Build robust server-side applications with scalable architecture and
+                    databases.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Contact -->
+    <div id="contact">
+
+        <h1>Contact <span>Me</span></h1>
+
+        <form action="./submit.html">
+
+            <div>
+                <label for="name">Name:</label>
+                <input type="text" id="name" placeholder="Enter your name">
+            </div>
+
+            <div>
+                <label for="email">Email:</label>
+                <input type="email" id="email" placeholder="Enter your email">
+            </div>
+
+            <div>
+                <label for="pass">Password:</label>
+                <input type="password" id="pass" placeholder="Enter your password">
+            </div>
+
+            <div>
+                <label for="phone">Phone:</label>
+                <input type="tel" id="phone" placeholder="Enter your phone number">
+            </div>
+
+            <div>
+                <label for="msg">Message:</label>
+                <textarea id="msg" placeholder="Enter your message"></textarea>
+            </div>
+
+            <button type="submit">Submit</button>
+
+        </form>
+
+    </div>
 
 </body>
 
